@@ -1,6 +1,6 @@
 我们知道，除了官方的 [AppCompatActivity](https://developer.android.com/jetpack/androidx/releases/appcompat) 外，还有一些优秀开发者写的`Activity`库，比如`drakeet`的 [AbsAboutActivity](https://github.com/PureWriter/about-page)。
 
-这时候我们要继承这些`Activity`做自己的处理的时候，继承了其他`Activity`就没法继承`BaseAppCompatActivity`了呀！那怎么办呢？
+这时候我们要继承这些`Activity`做自己的处理的时候，继承了其他`Activity`就没法继承`BaseLocaleAppCompatActivity`了呀！那怎么办呢？
 
 别急，下面是适配指南～
 
